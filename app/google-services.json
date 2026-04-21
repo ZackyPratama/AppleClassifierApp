@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "335456588250",
+    "project_id": "apple-classification-809dd",
+    "storage_bucket": "apple-classification-809dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:335456588250:android:9b039ef4eae7a59cb030e3",
+        "android_client_info": {
+          "package_name": "com.example.p2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbm0o6_8RaY0ujn1NmWz9OdBsQuZUZM5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

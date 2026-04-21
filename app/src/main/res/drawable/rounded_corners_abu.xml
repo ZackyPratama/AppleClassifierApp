@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Bagian pertama: Warna latar belakang -->
+    <item android:right="4dp" android:left="4dp" android:top="-2dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/abu"/> <!-- Ganti dengan warna yang Anda inginkan -->
+            <corners android:radius="16dp"/> <!-- Mengatur radius sudut untuk rounded corners -->
+        </shape>
+    </item>
+
+    <!-- Bagian kedua: Margin/spacing -->
+    <item android:right="4dp" android:left="4dp" android:bottom="4dp">
+        <!-- Ini adalah efek margin di sekitar item, jadi background akan memiliki jarak -->
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent"/> <!-- Membuat area ini transparan -->
+        </shape>
+    </item>
+</layer-list>

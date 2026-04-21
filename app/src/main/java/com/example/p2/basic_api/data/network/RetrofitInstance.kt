@@ -1,0 +1,36 @@
+package com.example.p2.basic_api.data.network
+
+import okhttp3.OkHttpClient
+import okhttp3.logging.HttpLoggingInterceptor
+import retrofit2.Retrofit
+import retrofit2.converter.gson.GsonConverterFactory
+
+
+object RetrofitInstance {
+    private const val BASE_URL_JSONPLACEHOLDER = "https://jsonplaceholder.typicode.com"
+    private const val BASE_URL_CRUDAPI = "https://crudapi.co.uk/api/v1/"
+
+    //update
+
+    private val client = OkHttpClient.Builder()
+        .addInterceptor(HttpLoggingInterceptor().apply {
+            level = HttpLoggingInterceptor.Level.BODY
+        })
+        .build()
+
+    fun getJsonPlaceholderApi() : ApiService{
+      return Retrofit.Builder()
+          .baseUrl(BASE_URL_JSONPLACEHOLDER)
+          .addConverterFactory(GsonConverterFactory.create())
+          .build()
+          .create(ApiService::class.java)
+    }
+
+    fun getCrudApi() : ApiService{
+        return Retrofit.Builder()
+            .baseUrl(BASE_URL_CRUDAPI)
+            .addConverterFactory(GsonConverterFactory.create())
+            .build()
+            .create(ApiService::class.java)
+    }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="hijaukostum">#cde00d</color>
+    <color name="rbbiru">#00594f</color>
+    <color name="hijau">#139402</color>
+    <color name="merghah">#EB4135</color>
+    <color name="merahmuda">#F38D86</color>
+    <color name="abu">#D9D9D9</color>
+
+
+</resources>
